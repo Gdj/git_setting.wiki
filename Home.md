@@ -1,1 +1,1 @@
-Welcome to the git_setting wiki!
+Git 사용방법 간단 요약
